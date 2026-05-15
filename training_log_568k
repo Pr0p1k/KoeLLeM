@@ -1,0 +1,147 @@
+aleksandrprokopev@Mac llm_test_framework %  source /Users/aleksandrprokopev/Documents
+/llm_test_framework/.venv/bin/activate
+(.venv) aleksandrprokopev@Mac llm_test_framework % cd fine_tuning 
+(.venv) aleksandrprokopev@Mac fine_tuning % python3 fine_tune.py 
+[fine_tune] Loading model from: meta-llama/Llama-3.2-1B-Instruct
+Loading weights: 100%|████████████████████████████| 146/146 [00:00<00:00, 341.76it/s]
+[fine_tune] Loading training data from: /Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/text_files
+[fine_tune] Train rows: 2922 | Eval rows: 154
+[transformers] warmup_ratio is deprecated and will be removed in v5.2. Use `warmup_steps` instead.
+Adding EOS to train dataset: 100%|█████| 2922/2922 [00:00<00:00, 41511.59 examples/s]
+Tokenizing train dataset: 100%|█████████| 2922/2922 [00:01<00:00, 1857.02 examples/s]
+Adding EOS to eval dataset: 100%|████████| 154/154 [00:00<00:00, 38789.50 examples/s]
+Tokenizing eval dataset: 100%|████████████| 154/154 [00:00<00:00, 1932.56 examples/s]
+trainable params: 11,272,192 || all params: 1,247,086,592 || trainable%: 0.9039
+[fine_tune] Starting training
+[transformers] The tokenizer has new PAD/BOS/EOS tokens that differ from the model config and generation config. The model config and generation config were aligned accordingly, being updated with the tokenizer's values. Updated tokens: {'eos_token_id': 128009, 'pad_token_id': 128009}.
+  0%|                                                        | 0/549 [00:00<?, ?it/s]/Users/aleksandrprokopev/Documents/llm_test_framework/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+{'loss': '5.207', 'grad_norm': '1.561', 'learning_rate': '0.0001059', 'entropy': '5.222', 'num_tokens': '7.494e+04', 'mean_token_accuracy': '0.2343', 'epoch': '0.05476'}
+{'loss': '4.619', 'grad_norm': '1.469', 'learning_rate': '0.0002', 'entropy': '4.525', 'num_tokens': '1.376e+05', 'mean_token_accuracy': '0.2704', 'epoch': '0.1095'}
+{'loss': '4.045', 'grad_norm': '1.202', 'learning_rate': '0.0001997', 'entropy': '3.951', 'num_tokens': '2.076e+05', 'mean_token_accuracy': '0.3425', 'epoch': '0.1643'}
+{'loss': '3.866', 'grad_norm': '1.387', 'learning_rate': '0.0001992', 'entropy': '3.703', 'num_tokens': '2.783e+05', 'mean_token_accuracy': '0.3822', 'epoch': '0.219'}
+{'loss': '3.644', 'grad_norm': '1.408', 'learning_rate': '0.0001982', 'entropy': '3.525', 'num_tokens': '3.414e+05', 'mean_token_accuracy': '0.4072', 'epoch': '0.2738'}
+{'loss': '3.495', 'grad_norm': '1.456', 'learning_rate': '0.0001969', 'entropy': '3.425', 'num_tokens': '4.074e+05', 'mean_token_accuracy': '0.4123', 'epoch': '0.3285'}
+{'loss': '3.443', 'grad_norm': '1.356', 'learning_rate': '0.0001953', 'entropy': '3.272', 'num_tokens': '4.722e+05', 'mean_token_accuracy': '0.438', 'epoch': '0.3833'}
+{'loss': '3.274', 'grad_norm': '1.327', 'learning_rate': '0.0001934', 'entropy': '3.168', 'num_tokens': '5.469e+05', 'mean_token_accuracy': '0.4426', 'epoch': '0.4381'}
+{'loss': '3.182', 'grad_norm': '1.57', 'learning_rate': '0.0001911', 'entropy': '3.043', 'num_tokens': '6.118e+05', 'mean_token_accuracy': '0.4673', 'epoch': '0.4928'}
+{'loss': '3.262', 'grad_norm': '1.46', 'learning_rate': '0.0001885', 'entropy': '3.195', 'num_tokens': '6.777e+05', 'mean_token_accuracy': '0.4441', 'epoch': '0.5476'}
+{'loss': '3.117', 'grad_norm': '1.499', 'learning_rate': '0.0001856', 'entropy': '2.994', 'num_tokens': '7.435e+05', 'mean_token_accuracy': '0.4707', 'epoch': '0.6023'}
+{'loss': '3.256', 'grad_norm': '1.721', 'learning_rate': '0.0001824', 'entropy': '3.082', 'num_tokens': '8.164e+05', 'mean_token_accuracy': '0.4486', 'epoch': '0.6571'}
+{'loss': '2.999', 'grad_norm': '1.594', 'learning_rate': '0.0001789', 'entropy': '2.848', 'num_tokens': '8.715e+05', 'mean_token_accuracy': '0.4892', 'epoch': '0.7118'}
+{'loss': '3.072', 'grad_norm': '1.61', 'learning_rate': '0.0001752', 'entropy': '3.041', 'num_tokens': '9.398e+05', 'mean_token_accuracy': '0.4603', 'epoch': '0.7666'}
+{'loss': '2.991', 'grad_norm': '1.449', 'learning_rate': '0.0001711', 'entropy': '2.975', 'num_tokens': '1.009e+06', 'mean_token_accuracy': '0.4708', 'epoch': '0.8214'}
+{'loss': '3.124', 'grad_norm': '1.51', 'learning_rate': '0.0001669', 'entropy': '3.008', 'num_tokens': '1.078e+06', 'mean_token_accuracy': '0.4628', 'epoch': '0.8761'}
+{'loss': '2.866', 'grad_norm': '1.4', 'learning_rate': '0.0001623', 'entropy': '2.751', 'num_tokens': '1.146e+06', 'mean_token_accuracy': '0.4976', 'epoch': '0.9309'}
+{'loss': '3.063', 'grad_norm': '1.372', 'learning_rate': '0.0001576', 'entropy': '2.996', 'num_tokens': '1.217e+06', 'mean_token_accuracy': '0.4657', 'epoch': '0.9856'}
+{'loss': '2.932', 'grad_norm': '1.457', 'learning_rate': '0.0001527', 'entropy': '2.769', 'num_tokens': '1.274e+06', 'mean_token_accuracy': '0.5012', 'epoch': '1.038'}
+{'loss': '2.797', 'grad_norm': '1.589', 'learning_rate': '0.0001476', 'entropy': '2.785', 'num_tokens': '1.337e+06', 'mean_token_accuracy': '0.4927', 'epoch': '1.093'}
+{'eval_loss': '2.748', 'eval_runtime': '440.1', 'eval_samples_per_second': '0.35', 'eval_steps_per_second': '0.175', 'eval_entropy': '2.858', 'eval_num_tokens': '1.337e+06', 'eval_mean_token_accuracy': '0.4928', 'epoch': '1.093'}
+{'loss': '2.822', 'grad_norm': '1.438', 'learning_rate': '0.0001423', 'entropy': '2.678', 'num_tokens': '1.412e+06', 'mean_token_accuracy': '0.5169', 'epoch': '1.148'}   
+{'loss': '2.824', 'grad_norm': '1.618', 'learning_rate': '0.0001369', 'entropy': '2.768', 'num_tokens': '1.473e+06', 'mean_token_accuracy': '0.4983', 'epoch': '1.203'}
+{'loss': '2.857', 'grad_norm': '1.34', 'learning_rate': '0.0001314', 'entropy': '2.756', 'num_tokens': '1.542e+06', 'mean_token_accuracy': '0.4974', 'epoch': '1.257'}
+{'loss': '2.941', 'grad_norm': '1.359', 'learning_rate': '0.0001257', 'entropy': '2.761', 'num_tokens': '1.606e+06', 'mean_token_accuracy': '0.4963', 'epoch': '1.312'}
+{'loss': '2.761', 'grad_norm': '1.466', 'learning_rate': '0.0001199', 'entropy': '2.715', 'num_tokens': '1.677e+06', 'mean_token_accuracy': '0.5041', 'epoch': '1.367'}
+{'loss': '2.67', 'grad_norm': '1.427', 'learning_rate': '0.0001141', 'entropy': '2.611', 'num_tokens': '1.747e+06', 'mean_token_accuracy': '0.5228', 'epoch': '1.422'}
+{'loss': '2.711', 'grad_norm': '1.569', 'learning_rate': '0.0001083', 'entropy': '2.64', 'num_tokens': '1.815e+06', 'mean_token_accuracy': '0.5177', 'epoch': '1.476'}
+{'loss': '2.701', 'grad_norm': '1.666', 'learning_rate': '0.0001024', 'entropy': '2.603', 'num_tokens': '1.884e+06', 'mean_token_accuracy': '0.5202', 'epoch': '1.531'}
+{'loss': '2.758', 'grad_norm': '1.428', 'learning_rate': '9.646e-05', 'entropy': '2.782', 'num_tokens': '1.953e+06', 'mean_token_accuracy': '0.4949', 'epoch': '1.586'}
+{'loss': '2.554', 'grad_norm': '1.402', 'learning_rate': '9.057e-05', 'entropy': '2.458', 'num_tokens': '2.018e+06', 'mean_token_accuracy': '0.546', 'epoch': '1.641'}
+{'loss': '2.705', 'grad_norm': '1.455', 'learning_rate': '8.471e-05', 'entropy': '2.556', 'num_tokens': '2.075e+06', 'mean_token_accuracy': '0.5331', 'epoch': '1.695'}
+{'loss': '2.736', 'grad_norm': '1.494', 'learning_rate': '7.89e-05', 'entropy': '2.63', 'num_tokens': '2.146e+06', 'mean_token_accuracy': '0.5124', 'epoch': '1.75'}
+{'loss': '2.692', 'grad_norm': '1.297', 'learning_rate': '7.317e-05', 'entropy': '2.504', 'num_tokens': '2.218e+06', 'mean_token_accuracy': '0.5353', 'epoch': '1.805'}
+{'loss': '2.655', 'grad_norm': '1.446', 'learning_rate': '6.753e-05', 'entropy': '2.482', 'num_tokens': '2.282e+06', 'mean_token_accuracy': '0.5435', 'epoch': '1.86'}
+{'loss': '2.665', 'grad_norm': '1.737', 'learning_rate': '6.2e-05', 'entropy': '2.481', 'num_tokens': '2.345e+06', 'mean_token_accuracy': '0.5454', 'epoch': '1.914'}
+{'loss': '2.545', 'grad_norm': '1.185', 'learning_rate': '5.661e-05', 'entropy': '2.575', 'num_tokens': '2.421e+06', 'mean_token_accuracy': '0.5269', 'epoch': '1.969'}
+ 67%|███████████████████████████▎             | 366/549 [14:58:11<3:49:18, 75.18s/it]/Users/aleksandrprokopev/Documents/llm_test_framework/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+{'loss': '2.653', 'grad_norm': '1.376', 'learning_rate': '5.137e-05', 'entropy': '2.579', 'num_tokens': '2.492e+06', 'mean_token_accuracy': '0.5247', 'epoch': '2.022'}
+{'loss': '2.519', 'grad_norm': '1.583', 'learning_rate': '4.63e-05', 'entropy': '2.454', 'num_tokens': '2.564e+06', 'mean_token_accuracy': '0.5526', 'epoch': '2.077'}
+{'loss': '2.515', 'grad_norm': '1.528', 'learning_rate': '4.141e-05', 'entropy': '2.39', 'num_tokens': '2.632e+06', 'mean_token_accuracy': '0.555', 'epoch': '2.131'}
+{'loss': '2.446', 'grad_norm': '1.192', 'learning_rate': '3.673e-05', 'entropy': '2.397', 'num_tokens': '2.698e+06', 'mean_token_accuracy': '0.5589', 'epoch': '2.186'}
+{'eval_loss': '2.558', 'eval_runtime': '506', 'eval_samples_per_second': '0.304', 'eval_steps_per_second': '0.152', 'eval_entropy': '2.521', 'eval_num_tokens': '2.698e+06', 'eval_mean_token_accuracy': '0.5196', 'epoch': '2.186'}
+{'loss': '2.391', 'grad_norm': '1.215', 'learning_rate': '3.227e-05', 'entropy': '2.425', 'num_tokens': '2.759e+06', 'mean_token_accuracy': '0.5453', 'epoch': '2.241'}   
+{'loss': '2.605', 'grad_norm': '1.668', 'learning_rate': '2.805e-05', 'entropy': '2.477', 'num_tokens': '2.828e+06', 'mean_token_accuracy': '0.5425', 'epoch': '2.296'}
+{'loss': '2.546', 'grad_norm': '1.319', 'learning_rate': '2.407e-05', 'entropy': '2.519', 'num_tokens': '2.896e+06', 'mean_token_accuracy': '0.5311', 'epoch': '2.35'}
+{'loss': '2.578', 'grad_norm': '1.338', 'learning_rate': '2.037e-05', 'entropy': '2.516', 'num_tokens': '2.968e+06', 'mean_token_accuracy': '0.5375', 'epoch': '2.405'}
+{'loss': '2.545', 'grad_norm': '1.454', 'learning_rate': '1.694e-05', 'entropy': '2.489', 'num_tokens': '3.031e+06', 'mean_token_accuracy': '0.5381', 'epoch': '2.46'}
+{'loss': '2.385', 'grad_norm': '1.243', 'learning_rate': '1.379e-05', 'entropy': '2.355', 'num_tokens': '3.097e+06', 'mean_token_accuracy': '0.5624', 'epoch': '2.515'}
+{'loss': '2.716', 'grad_norm': '1.382', 'learning_rate': '1.095e-05', 'entropy': '2.551', 'num_tokens': '3.169e+06', 'mean_token_accuracy': '0.5305', 'epoch': '2.569'}
+{'loss': '2.503', 'grad_norm': '1.375', 'learning_rate': '8.423e-06', 'entropy': '2.45', 'num_tokens': '3.232e+06', 'mean_token_accuracy': '0.5482', 'epoch': '2.624'}
+{'loss': '2.434', 'grad_norm': '1.411', 'learning_rate': '6.212e-06', 'entropy': '2.319', 'num_tokens': '3.297e+06', 'mean_token_accuracy': '0.5744', 'epoch': '2.679'}
+{'loss': '2.54', 'grad_norm': '1.512', 'learning_rate': '4.327e-06', 'entropy': '2.428', 'num_tokens': '3.369e+06', 'mean_token_accuracy': '0.5504', 'epoch': '2.734'}
+{'loss': '2.589', 'grad_norm': '1.251', 'learning_rate': '2.777e-06', 'entropy': '2.493', 'num_tokens': '3.433e+06', 'mean_token_accuracy': '0.537', 'epoch': '2.789'}
+{'loss': '2.606', 'grad_norm': '1.441', 'learning_rate': '1.565e-06', 'entropy': '2.548', 'num_tokens': '3.502e+06', 'mean_token_accuracy': '0.5288', 'epoch': '2.843'}
+{'loss': '2.478', 'grad_norm': '1.398', 'learning_rate': '6.966e-07', 'entropy': '2.395', 'num_tokens': '3.568e+06', 'mean_token_accuracy': '0.5557', 'epoch': '2.898'}
+{'loss': '2.467', 'grad_norm': '1.159', 'learning_rate': '1.743e-07', 'entropy': '2.388', 'num_tokens': '3.638e+06', 'mean_token_accuracy': '0.5579', 'epoch': '2.953'}
+100%|███████████████████████████████████████████| 549/549 [18:18:48<00:00, 41.23s/it]/Users/aleksandrprokopev/Documents/llm_test_framework/.venv/lib/python3.14/site-packages/torch/utils/data/dataloader.py:775: UserWarning: 'pin_memory' argument is set as true but not supported on MPS now, device pinned memory won't be used.
+  super().__init__(loader)
+{'eval_loss': '2.533', 'eval_runtime': '469.7', 'eval_samples_per_second': '0.328', 'eval_steps_per_second': '0.164', 'eval_entropy': '2.507', 'eval_num_tokens': '3.693e+06', 'eval_mean_token_accuracy': '0.5229', 'epoch': '3'}
+{'train_runtime': '6.64e+04', 'train_samples_per_second': '0.132', 'train_steps_per_second': '0.008', 'train_loss': '2.908', 'epoch': '3'}                                
+100%|██████████████████████████████████████████| 549/549 [18:26:39<00:00, 120.95s/it]
+[fine_tune] Saving LoRA adapter -> outputs/llama-3.2-1b-instruct-finetuned/adapter
+[fine_tune] Merging adapter into base weights -> outputs/llama-3.2-1b-instruct-finetuned/merged
+Writing model shards: 100%|████████████████████████████| 1/1 [00:03<00:00,  3.22s/it]
+[fine_tune] Done
+(.venv) aleksandrprokopev@Mac fine_tuning % 
+
+
+aleksandrprokopev@Mac llm_test_framework % python fine_tuning/run_inference.py --adapter-path /Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter --prompt "En Kölle wääde Nome öff met enem Artikel jenannt"
+[infer] mode flags: no_adapter=False merged=False adapter_path_arg=/Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter -> effective_adapter_path=/Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter
+[infer] Loading base model: meta-llama/Llama-3.2-1B-Instruct
+Loading weights: 100%|████████████████████████████| 146/146 [00:00<00:00, 246.95it/s]
+[infer] Applying LoRA adapter from: /Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter
+[infer]   adapter dir contents: ['README.md', 'adapter_config.json', 'adapter_model.safetensors', 'chat_template.jinja', 'tokenizer.json', 'tokenizer_config.json', 'training_args.bin']
+[infer]   PEFT wrapping confirmed. active_adapters=['default'] trainable_params_in_loaded_state=0
+[infer] Ready.
+
+En Kölle wääde Nome öff met enem Artikel jenannt
+
+De Name en Kölle
+Ene Name em Kölle ess e janz eijentlich Name, wi jenau wie de andere Name in Kölle. Dat heiß, dat et nit nur e Name sin, sondern et sin e Name un en Name sin.
+Et jitt och de Name en Kölle, die sech noh dä Namen ändere. Däm es et, wat me dä Name noh jemaat hätt.
+Die Name wör noh de Jraavschlach, dat me noh dem Name en Kölle noh jemaat hätt, för e paar Joohr bejonn.
+Wann me dä Name noh jemaat hätt, dann kännt me dat noch noh, wenn de Kölner sich  jood kennt. Wenn me sich nit bekannt vun dä Name kann, dann kann me nit e Name sehe.
+
+
+
+
+aleksandrprokopev@Mac llm_test_framework % python fine_tuning/run_inference.py --adapter-path /Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter --prompt "Ävver et Hätz bliev he en Kölle
+Ejal, wohin et Dich och trick"
+[infer] mode flags: no_adapter=False merged=False adapter_path_arg=/Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter -> effective_adapter_path=/Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter
+[infer] Loading base model: meta-llama/Llama-3.2-1B-Instruct
+Loading weights: 100%|████████████████████████████| 146/146 [00:00<00:00, 394.22it/s]
+[infer] Applying LoRA adapter from: /Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter
+[infer]   adapter dir contents: ['README.md', 'adapter_config.json', 'adapter_model.safetensors', 'chat_template.jinja', 'tokenizer.json', 'tokenizer_config.json', 'training_args.bin']
+[infer]   PEFT wrapping confirmed. active_adapters=['default'] trainable_params_in_loaded_state=0
+[infer] Ready.
+
+Ävver et Hätz bliev he en Kölle
+Ejal, wohin et Dich och trick un jätt zom Ävvveretshoof lääse kann, es et ävver janz en Kölle. Et wääde deijt et, wie se noh d'r Ußbodde em Joohr 2005 noch opjekumme hät.
+De Ärvschööff vun däm Ärvschööff
+Hätt witt e nix mieh doannd, wat hä äwwer domet öm dröm jemaat hät. Dänne Jemenge, di se bei d'r Ärvschööff dren möte, woohre nit wigger, wi mer en d'r Kirchstern jehüüre. Mer kütt met däm Jefäll, wi dat allzije Zick nit mieh dunn, do waaße se ävver en d'r Nöhder vun de Ärvschööff.
+En d'r Kirchstern han se et ävver och nit verloore. Di hatt jott för et Wonnere , su dat se nit mieh dorop krije dunn, ävver dat weed nit mieh ömjebraad. Dat s
+
+
+
+aleksandrprokopev@Mac llm_test_framework % python fine_tuning/run_inference.py --adapter-path /Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter --prompt "Welche Veedel jitt ed en Kölle"
+[infer] mode flags: no_adapter=False merged=False adapter_path_arg=/Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter -> effective_adapter_path=/Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter
+[infer] Loading base model: meta-llama/Llama-3.2-1B-Instruct
+Loading weights: 100%|████████████████████████████| 146/146 [00:00<00:00, 165.85it/s]
+[infer] Applying LoRA adapter from: /Users/aleksandrprokopev/Documents/llm_test_framework/fine_tuning/outputs/llama-3.2-1b-instruct-finetuned/adapter
+[infer]   adapter dir contents: ['README.md', 'adapter_config.json', 'adapter_model.safetensors', 'chat_template.jinja', 'tokenizer.json', 'tokenizer_config.json', 'training_args.bin']
+[infer]   PEFT wrapping confirmed. active_adapters=['default'] trainable_params_in_loaded_state=0
+[infer] Ready.
+
+Welche Veedel jitt ed en Kölle
+
+He die Sie ös op Stolberjer Platt
+(Sije op Stolberjer Platt )
+un jeschrieve wie moch öt kallt
+(Sije jeschrieve wie moch öt kallt )
+Dä Artikel iss noh koot. Äan mache donäß översatz?
+Di Veedele em Kölner Stadtdeel
+D Stadtdeel Kölle weed us 5 Veedele jösproche, di di Veedel, däm mo vöör dr Kölner Stadträät en d Stadt deent, ä Kölsch heechd dat Kölner Stadtdeel . D Veedelle send:
+1. Breenich , dat es dr Aavang van d Stadtdeel.
+2. Bonn , dat woch em Alder va Kölle önö wichtije Besitz van dr Huchdütsche Römisch-Deutsche Reich .
+3. Kalk , dat hüü z daach öt Veedel van dr Jemeende Kalk jehüüd. Em Alder woch öt met dr Jemeende Kalk önö Besitz va d Noodvordung. Dat litt en öt n
